@@ -21,7 +21,16 @@ body {
     height: 50px;
     justify-content: space-between;
     align-items: center;
+    padding: 35px;
   
+}
+
+h1 {
+    color: blue;
+}
+
+.header__menu-link-C {
+     color:blue ;
 }
 
 .header__menu {
@@ -29,31 +38,74 @@ body {
     gap: 10px;
 }
 
-.card {
-   width: 550px;
-   height: 480px;
-   background-color: rgb(255, 240, 240);
-   padding: 40px;
-   border-radius: 10px;
-}
-
 .section-descrition {
     display: flex;
     align-items: center;
     justify-content: center;
+     text-align: center;
+    margin: 15px 0 30px;
+    
 }
 
 
 .section-title {
-    color: blue;
+    color: rgb(53, 4, 230);
+     display: flex;
+    align-items: center;
+    justify-content: center;
+     margin-bottom: 10px;
 }
+
 
 .main {
     width: 500px;
-    height: 600px;
-    background-color: blue;
+    height: 500px;
+   margin: 30px auto;
+    background-color: rgb(253, 254, 255);
     display: flex;
-    align-items: center;
-    justify-content: center;
-
+    flex-direction: column;
+    border-radius: 10px;
+    padding: 20px;
+      border-radius: 10px;
+    
 }
+
+.main__header {
+    display: flex;
+    flex-direction: column;
+   gap:10px;
+    margin-bottom: 20px;
+}
+
+.header__title{
+    color:blue;
+      margin-bottom: 5px;
+}
+
+form {
+    margin-top: 5px;
+    gap:15px;
+}
+
+form div{
+    margin-bottom: 10px;
+}
+
+button {
+  
+    width: 100%;
+    padding: 12px;
+    font-size: 14px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+ .footer {
+    display: flex;
+    justify-content:space-between;
+     padding: 10px;
+     text-align: center;
+ }
+
